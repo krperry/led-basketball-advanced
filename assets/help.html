@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Basketball Advanced help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Basketball Advanced help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Basketball Advanced by ear</a></li>
+</ul>
+</nav>
+<p>Basketball with a team-mate. The original game plays like Mattel's Basketball 2 of 1979: passes, five defenders, three kinds of defense, fouls, free throws, the 24-second clock and three-point shots. Blind and sighted players play the same game by the same rules, and you can play it entirely by ear.</p>
+<p>In the extended games your team-mate runs free on a bigger court. You pass, call screens, time your shots, fight for rebounds and defend.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-basketball-advanced/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none. Stereo headphones are best, but one ear or one speaker is enough.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like Mattel's Basketball 2 of 1979. The court has seven columns and five rows, and the basket is over the middle of the top row. You have one team-mate, and five defenders are against you.</p>
+<p>Before each attack the other side chooses its defense: 1 is man to man, 2 is a zone, and 3 is a press. The one with the ball is not told which.</p>
+<p>One press of an arrow is one step. Press two arrows together for a diagonal step, or use Home, End, Page Up and Page Down.</p>
+<p>P passes straight or diagonally toward your team-mate. If he is on that line the ball gets to him, and you go on with him. A defender on the way takes the ball, but not one right beside you.</p>
+<p>Space shoots. The ball can go in from 17 places. Your step has a second, high note there. A defender on the way blocks the shot, and the first one at the loose ball has it. Two quick bells mean that nobody is in the way: shoot!</p>
+<p>Most places are worth 2 points. The two top corners, the two places at the sides of row 2, and the middle of row 1 are worth 3.</p>
+<p>A shot may be fouled, most often near the basket. Then Space throws a free throw, one after a basket and two after a miss.</p>
+<p>You have 24 seconds for a shot, and may stand only 3 seconds in the key, which is the middle three columns from row 3 up. A second of this clock is shorter than a real one. There are four quarters of 12 minutes, and overtime after a tie.</p>
+<p>For blind players: the defenders buzz one after the other from left to right. A higher buzz is nearer the top than you. A bell is your team-mate, and when a second note rings with it, a pass will get there.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>One step; two together for a diagonal</td></tr>
+<tr><th scope="row">Home, End, Page Up and Page Down</th><td>One diagonal step</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">Space or Enter</th><td>Start, shoot, free throw</td></tr>
+<tr><th scope="row">1, 2 and 3</th><td>Your defense: man to man, zone or press</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">T</th><td>Time, and the 24 seconds</td></tr>
+<tr><th scope="row">D</th><td>Where the defenders are</td></tr>
+<tr><th scope="row">L</th><td>Where you are, and what a shot is worth</td></tr>
+<tr><th scope="row">B</th><td>Where your team-mate is</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, taking turns. At first 1.</li>
+<li><strong>Speed:</strong> high school; college; all-star; professional. At first high school. These are the four speeds of the original.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Full game:</strong> four quarters, and overtime after a tie</li>
+<li><strong>First to 21:</strong> no game clock</li></ul>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, taking turns. At first 1.</li>
+<li><strong>Computer players:</strong> easy; regular; hard. At first regular.</li>
+<li><strong>Defenders:</strong> 2 or 3. At first 2.</li>
+<li><strong>Quarter:</strong> 30 seconds, 1 minute or 2 minutes. At first 1 minute.</li>
+<li><strong>Practice:</strong> Shooting practice, Passing practice and Team play.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>In these games you play with a team-mate on half a court of nine columns and seven rows. The basket is in the middle of the top row. Two or three defenders are against you. Hold the arrows to run.</p>
+<p>Your team-mate runs to a free place. A bell tells where: its height is the row, and its side is left or right of you. When a second, high note rings with it, the pass is open. P passes. Then you are the one who has the ball.</p>
+<p>To shoot, hold Space. Notes rise. Let go at the note with a bell in it: it is right for your distance. Two quick bells tell you that a shot from here has a good chance. Each defender beside you makes it worse. From four steps or more a basket is worth 3, or else 2.</p>
+<p>A buzz is a defender: high when above you, low when below. Two quick buzzes are right beside you. When you hear three rising chirps, the ball is about to be stolen: step away or pass.</p>
+<p>C calls a screen: your team-mate stands in the way of the nearest defender. Go past him on that side.</p>
+<p>After a miss the ball falls near the basket. Run to its bells: the first one there has it. You have 24 seconds for a shot, and the last five tick.</p>
+<p>When the computer has the ball you are a defender. The ball sounds from its side, and bends up or down to its row. Twice means that you are beside it: press Space to reach for it. Half of these work, and after a miss you are off balance. Tab takes another defender.</p>
+<p>Full game has four quarters, and overtime after a tie. In First to 21 there is no game clock. The practice has shots from anywhere, passes until one is stolen, and team play with screens.</p>
+<p>Two players: the one with the ball has the arrows, Space and P. The other one defends with W, A, S and D, reaches with F, and takes another defender with Q.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Run. Hold them, and two together for a diagonal.</td></tr>
+<tr><th scope="row">Space or Enter</th><td>Start. Hold it for a shot, and let go. On defense: reach for the ball.</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">C</th><td>Call a screen</td></tr>
+<tr><th scope="row">Tab</th><td>The other team-mate. On defense: another defender.</td></tr>
+<tr><th scope="row">W, A, S and D</th><td>Run on defense, for two players</td></tr>
+<tr><th scope="row">F and Q</th><td>Reach for the ball, and another defender, for two players</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">T</th><td>Score and time</td></tr>
+<tr><th scope="row">D</th><td>Where the defenders are</td></tr>
+<tr><th scope="row">L</th><td>Where you and the ball are</td></tr>
+<tr><th scope="row">B</th><td>Where your team-mates are, and who is open</td></tr>
+<tr><th scope="row">G</th><td>Where the basket is, and the chance of a shot</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Shooting practice:</strong> ten shots from anywhere</li>
+<li><strong>Passing practice:</strong> pass until one is stolen, at most 20 times</li>
+<li><strong>Team play:</strong> ten attacks, to try passes and screens</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in this folder:</p>
+<pre><code>%APPDATA%\LED Basketball Advanced</code></pre>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game, and three ticks count you in when you go on.</p>
+<h2 id="by-ear">Playing LED Basketball Advanced by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. The game asks for your defense: press 2 for a zone. The computer attacks first.</li>
+<li>When it says Your ball, choose nothing: press Up Arrow to start. Each press is one step.</li>
+<li>The five buzzes are the defenders, from left to right. A higher one is nearer the basket than you.</li>
+<li>A step with a second, high note is a place to shoot from. When you hear two quick bells, press Space at once.</li>
+<li>The bell is your team-mate. If a high note rings with it, P gets the ball there.</li>
+<li>In the new games hold the arrows to run. Hold Space, and let go at the note with a bell in it.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">Your step</th><td>A bounce at the height of your row; a second, high note: a place to shoot from</td></tr>
+<tr><th scope="row">Your team-mate</th><td>A bell at the height of the row, from its side; with a high note: the pass is open</td></tr>
+<tr><th scope="row">A defender</th><td>A low buzz, higher when above you and lower when below</td></tr>
+<tr><th scope="row">A defender beside you (new games)</th><td>Two quick buzzes</td></tr>
+<tr><th scope="row">Somebody reaches for the ball (new games)</th><td>Three rising chirps</td></tr>
+<tr><th scope="row">A good shot</th><td>Two quick bells</td></tr>
+<tr><th scope="row">The shot meter (new games)</th><td>Rising notes; the right one has a bell in it</td></tr>
+<tr><th scope="row">The loose ball</th><td>Two bell notes at the height of its row</td></tr>
+<tr><th scope="row">The ball, when you defend (new games)</th><td>A round tone from its side, that bends to its row; twice when you are beside it</td></tr>
+<tr><th scope="row">One whistle</th><td>A foul</td></tr>
+<tr><th scope="row">Two whistles</th><td>The other side gets the ball</td></tr>
+<tr><th scope="row">Three whistles</th><td>Three seconds in the key</td></tr>
+<tr><th scope="row">Two points</th><td>Three equal notes and a high one</td></tr>
+<tr><th scope="row">Three points</th><td>The same twice</td></tr>
+<tr><th scope="row">End of a quarter</th><td>A buzzer</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Set Speakers to mono in Settings. Low ticks before a sound then mean left, and high ticks after it mean right. One to three ticks tell how far. No ticks mean straight ahead.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. In the original game no key has to be held down. In the new games you hold the arrows to run. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-basketball-advanced/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
