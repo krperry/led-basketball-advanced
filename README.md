@@ -179,6 +179,66 @@ Practice is in Options, when Game type is extended.
 - **Passing practice:** pass until one is stolen, at most 20 times
 - **Team play:** ten attacks, to try passes and screens
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original game
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | One step; two together for a diagonal. |
+| Left stick, across a corner | The same, one step across the corner. |
+| A | Start, shoot, free throw. |
+| B | Pass. |
+| X | Where you are, and what a shot is worth. |
+| Y | Where the defenders are. |
+| Left bumper | Where your team-mate is. |
+| Right bumper | Time, and the 24 seconds. |
+| Left trigger | Score. |
+| Right stick, left and right | Choose a character. Press the stick to type it. Your defense: man to man, zone or press. |
+
+### The new games
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Run. Hold them, and two together for a diagonal. |
+| Left stick | It goes in eight directions. |
+| A | Start. Hold it for a shot, and let go. On defense: reach for the ball. |
+| B | Pass. |
+| X | The other team-mate. On defense: another defender. |
+| Y | Where the defenders are. |
+| Left bumper | Where your team-mates are, and who is open. |
+| Right bumper | Where you and the ball are. |
+| Left trigger | Call a screen. |
+| Right trigger | Score and time. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Score; Where the basket is, and the chance of a shot. |
+| Second controller | With two people and two controllers, each has one side. The side that defends runs with the left stick or the directional pad. A reaches for the ball, and X changes the defender. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in this folder:
@@ -248,6 +308,8 @@ on Linux and macOS, but that has not been tried.
 - `plays.py`: what is special about basketball there
 - `fieldsounds.py`: sounds that games with teams share
 - `fields.py`: held arrows, sides and the round of guiding sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `players.py`: one running game, and the app around it
 - `engine.py`: the steady clock under the rules
