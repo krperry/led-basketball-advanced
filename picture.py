@@ -58,7 +58,7 @@ class Board(Device):
                 ("PRESS 3", pygame.K_3))):
             self.key(surface, (276 + i * 100, 540, 92, 42), label, key,
                      size=16, lit=choosing)
-        self.key(surface, (276, 600, 142, 60), "PASS  P", pygame.K_p)
+        self.key(surface, (276, 600, 142, 60), "PASS  T", pygame.K_t)
         self.key(surface, (426, 600, 142, 60), "SHOOT", pygame.K_SPACE)
         for x, y, label, key in ((640, 580, "<", pygame.K_LEFT),
                                  (738, 540, "UP", pygame.K_UP),
@@ -116,7 +116,7 @@ class Board(Device):
                 self.window(surface, (160, 580), f"QUARTER {game.quarter}",
                             f"{int(game.clock + 0.999):3d}", 22)
         for i, (key, name) in enumerate((
-                (pygame.K_p, "P  PASS"), (pygame.K_c, "C  SCREEN"),
+                (pygame.K_t, "T  PASS"), (pygame.K_c, "C  SCREEN"),
                 (pygame.K_TAB, "TAB"))):
             self.key(surface, (390 + i * 150, 662, 140, 32), name, key,
                      size=17)

@@ -42,7 +42,7 @@ zone, and 3 is a press. The one with the ball is not told which.
 One press of an arrow is one step. Press two arrows together for a diagonal
 step, or use Home, End, Page Up and Page Down.
 
-P passes straight or diagonally toward your team-mate. If he is on that line
+T passes straight or diagonally toward your team-mate. If he is on that line
 the ball gets to him, and you go on with him. A defender on the way takes the
 ball, but not one right beside you.
 
@@ -69,13 +69,13 @@ second note rings with it, a pass will get there.
 |---|---|
 | Arrows | One step; two together for a diagonal |
 | Home, End, Page Up and Page Down | One diagonal step |
-| P | Pass |
+| T | Pass |
 | Space or Enter | Start, shoot, free throw |
 | 1, 2 and 3 | Your defense: man to man, zone or press |
 | S | Score |
-| T | Time, and the 24 seconds |
+| C | Time, and the 24 seconds |
 | D | Where the defenders are |
-| L | Where you are, and what a shot is worth |
+| W | Where you are, and what a shot is worth |
 | B | Where your team-mate is |
 
 These keys work in every game:
@@ -83,7 +83,7 @@ These keys work in every game:
 | Key | What it does |
 |---|---|
 | R | What happened last |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -126,7 +126,7 @@ are against you. Hold the arrows to run.
 
 Your team-mate runs to a free place. A bell tells where: its height is the
 row, and its side is left or right of you. When a second, high note rings with
-it, the pass is open. P passes. Then you are the one who has the ball.
+it, the pass is open. T passes. Then you are the one who has the ball.
 
 To shoot, hold Space. Notes rise. Let go at the note with a bell in it: it is
 right for your distance. Two quick bells tell you that a shot from here has a
@@ -152,22 +152,21 @@ Full game has four quarters, and overtime after a tie. In First to 21 there is
 no game clock. The practice has shots from anywhere, passes until one is
 stolen, and team play with screens.
 
-Two players: the one with the ball has the arrows, Space and P. The other one
+Two players: the one with the ball has the arrows, Space and T. The other one
 defends with W, A, S and D, reaches with F, and takes another defender with Q.
 
 | Key | What it does |
 |---|---|
 | Arrows | Run. Hold them, and two together for a diagonal. |
 | Space or Enter | Start. Hold it for a shot, and let go. On defense: reach for the ball. |
-| P | Pass |
+| T | Pass |
 | C | Call a screen |
 | Tab | The other team-mate. On defense: another defender. |
 | W, A, S and D | Run on defense, for two players |
 | F and Q | Reach for the ball, and another defender, for two players |
-| S | Score |
-| T | Score and time |
+| S, or V for two players | Score and time |
 | D | Where the defenders are |
-| L | Where you and the ball are |
+| W, or L for two players | Where you and the ball are |
 | B | Where your team-mates are, and who is open |
 | G | Where the basket is, and the chance of a shot |
 
@@ -215,7 +214,7 @@ Circle, X is Square and Y is Triangle.
 | Right bumper | Where you and the ball are. |
 | Left trigger | Call a screen. |
 | Right trigger | Score and time. |
-| Right stick, up and down | Choose one of these, and press the stick to do it: Score; Where the basket is, and the chance of a shot. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Where the basket is, and the chance of a shot. |
 | Second controller | With two people and two controllers, each has one side. The side that defends runs with the left stick or the directional pad. A reaches for the ball, and X changes the defender. |
 
 ### In every game

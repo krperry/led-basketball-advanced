@@ -14,7 +14,7 @@ other, and playing by ear is not an easier game.
    nearer the basket than you.
 4. A step with a second, high note is a place to shoot from. When you hear two
    quick bells, press Space at once.
-5. The bell is your team-mate. If a high note rings with it, P gets the ball
+5. The bell is your team-mate. If a high note rings with it, T gets the ball
    there.
 6. In the new games hold the arrows to run. Hold Space, and let go at the note
    with a bell in it.
@@ -61,8 +61,8 @@ Monarch or any other device.
 
 The game speaks through JAWS, NVDA or another running screen reader, or else
 Windows speech. Settings, then Announcements, has full, short and off. Off
-keeps what you must act on. Backspace says the last message again, and R tells
-what happened before it.
+keeps what you must act on. Backspace or Grave, the key above Tab, says the
+last message again, and R tells what happened before it.
 
 ## If something is wrong
 
